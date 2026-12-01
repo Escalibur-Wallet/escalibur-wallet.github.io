@@ -22,11 +22,11 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://escaliburwallet.com/compartilhar.jpg?v=5b5615c423">
 <link rel="preload" href="../fontes/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../estilo.css?v=915f864566">
+<link rel="stylesheet" href="../estilo.css?v=1313dbab05">
 <link rel="icon" href="../icone-96.png" sizes="96x96" type="image/png">
 <link rel="icon" href="../icone-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="../icone-180.png">
-<script src="../site.js?v=2ddab1d4f9" defer></script>
+<script src="../site.js?v=6cd5dd2678" defer></script>
 </head>
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -49,7 +49,7 @@
 <p class="lead">O PIN, o chip de segurança do celular e 256 MiB de memória por tentativa trancam a sua chave, e cada camada cobra caro de quem tenta passar. Aqui você vê o que cada uma protege, e o que esta página afirma é conferido no código a cada mudança. O modelo de ameaça completo, com os números, está aberto para você conferir em <a href="https://github.com/Escalibur-Wallet/escalibur-wallet/blob/main/docs/seguranca.md">docs/seguranca.md</a>.</p>
 <ul class="seg-resumo" aria-label="Em resumo" data-revelar>
 <li><b>0</b><span>servidores da Escalibur no caminho</span></li>
-<li><b>187</b><span>verificações a cada mudança</span></li>
+<li><b>194</b><span>verificações a cada mudança</span></li>
 <li><b>256 MiB</b><span>de memória por tentativa de PIN</span></li>
 </ul>
 </div>
@@ -58,7 +58,7 @@
 <section class="bloco titulos-centro" aria-labelledby="t-promessas">
 <div class="wrap">
 <h2 id="t-promessas">Seis garantias, conferidas no código</h2>
-<p class="lead intro">Não é promessa de folheto: cada uma é checada no código a cada mudança, nas 187 verificações da <a href="../auditoria/">auditoria</a>.</p>
+<p class="lead intro">Não é promessa de folheto: cada uma é checada no código a cada mudança, nas 194 verificações da <a href="../auditoria/">auditoria</a>.</p>
 <ul class="promessas">
 <li data-revelar><span class="promessa-icone"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V7.8a3.5 3.5 0 0 1 7 0v2.7M12 14.5v2.2"/></svg></span><h3>As palavras nunca saem do celular em claro.</h3><p>Cifradas, só saem por ação sua, num envelope com senha própria. O app não tem conta nem servidor, e não manda chave nem palavra para lugar nenhum.</p></li>
 <li data-revelar><span class="promessa-icone"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor" stroke="none"><circle cx="7" cy="6.5" r="1.5"/><circle cx="12" cy="6.5" r="1.5"/><circle cx="17" cy="6.5" r="1.5"/><circle cx="7" cy="11.5" r="1.5"/><circle cx="12" cy="11.5" r="1.5"/><circle cx="17" cy="11.5" r="1.5"/><circle cx="12" cy="16.5" r="1.5"/></g><path d="M4 20 20 4"/></svg></span><h3>Nenhum verificador de PIN gravado.</h3><p>A chave raiz vai cifrada por uma chave derivada do PIN, com Argon2id de 256 MiB, dentro de um embrulho que só abre no chip de segurança do aparelho (o Secure Enclave, no iPhone). Cada tentativa passa pelo aparelho, uma de cada vez.</p></li>
@@ -144,14 +144,14 @@
 <article class="painel" data-revelar aria-labelledby="t-auditar">
 <p class="sobretitulo">Auditoria</p>
 <h2 id="t-auditar">Conferido por script, a cada mudança</h2>
-<p class="lead intro">O que esta página afirma, o <code>tools/verificar.sh</code> confere no código: rede só no módulo de rede, chave só no módulo de chaves, chaveiro só em dois arquivos, nenhum SDK de análise, nenhum host fora da lista. São 187 verificações, e o CI roda todas a cada push.</p>
+<p class="lead intro">O que esta página afirma, o <code>tools/verificar.sh</code> confere no código: rede só no módulo de rede, chave só no módulo de chaves, chaveiro só em dois arquivos, nenhum SDK de análise, nenhum host fora da lista. São 194 verificações, e o CI roda todas a cada push.</p>
 <div class="botoes links-bloco"><a class="botao botao-principal" href="../auditoria/">Abrir a auditoria</a></div>
 </article>
 <article class="painel" data-revelar aria-labelledby="t-relatar">
 <p class="sobretitulo">Bugs</p>
 <h2 id="t-relatar">Achou um bug?</h2>
 <p class="lead intro">Relate em particular pelo <a href="https://github.com/Escalibur-Wallet/escalibur-wallet/security/advisories/new">GitHub</a>, sem abrir issue pública. Os prazos que assumimos:</p>
-<ol class="prazos"><li><b>72 horas</b><span>Confirmação do recebimento</span></li><li><b>7 dias</b><span>Triagem</span></li><li><b>30 dias</b><span>Correção de bug crítico</span></li><li><b>até 90 dias</b><span>Divulgação coordenada</span></li></ol>
+<ol class="prazos"><li><b>24 horas</b><span>Confirmação do recebimento</span></li><li><b>24 horas (a chegada às lojas depende da revisão da Apple e do Google)</b><span>Correção de bug crítico</span></li><li><b>7 dias</b><span>Triagem das demais</span></li><li><b>até 90 dias</b><span>Divulgação coordenada</span></li></ol>
 <p class="apoio links-bloco">Pesquisa de boa-fé dentro do escopo não é tratada como violação. O escopo completo está no <a href="https://github.com/Escalibur-Wallet/escalibur-wallet/blob/main/SECURITY.md">SECURITY.md</a>.</p>
 </article>
 </div>
@@ -164,8 +164,8 @@
 <canvas class="final-3d" aria-hidden="true"></canvas>
 </div>
 <h2 class="titulo-secao" id="t-final">Sua chave. Seu celular.<br>Mais ninguém.</h2>
-<p class="lead">Sem conta, sem servidor da Escalibur e sem ninguém do nosso lado com acesso ao seu saldo. Só você assina. Disponível no Google Play. Em breve na App Store.</p>
-<div class="lojas"><div class="botoes"><span class="selo-loja em-breve"><img src="../selos/baixar-na-app-store.svg" alt="Baixar na App Store" width="156" height="52"></span><a class="selo-loja" href="https://play.google.com/store/apps/details?id=app.escalibur.wallet"><img src="../selos/disponivel-no-google-play.png" alt="Disponível no Google Play" width="175" height="52"></a></div><p class="lojas-nota">Em breve na App Store.</p></div>
+<p class="lead">Sem conta, sem servidor da Escalibur e sem ninguém do nosso lado com acesso ao seu saldo. Só você assina. Disponível no Google Play. No iPhone, pelo TestFlight da Apple.</p>
+<div class="lojas"><div class="botoes"><a class="selo-loja" href="https://testflight.apple.com/join/NhEXg5n8"><img src="../selos/baixar-na-app-store.svg" alt="Baixar na App Store" width="156" height="52"></a><a class="selo-loja" href="https://play.google.com/store/apps/details?id=app.escalibur.wallet"><img src="../selos/disponivel-no-google-play.png" alt="Disponível no Google Play" width="175" height="52"></a></div><p class="lojas-nota">No iPhone, pelo TestFlight da Apple.</p></div>
 </div>
 <div class="podio" aria-label="Telas do app, em inglês">
 <div class="aparelho podio-lado"><div class="tela"><img class="capa" src="../midia/foto-carteira.webp" alt="A Carteira no app, em inglês: o saldo total e a lista de ativos" width="720" height="1566" loading="lazy" decoding="async"></div></div>
@@ -181,8 +181,8 @@
 <div class="rodape-colunas">
 <div class="rodape-marca">
 <a class="marca" href="../"><img src="../icone-64.png" alt="" width="28" height="28">Escalibur Wallet</a>
-<p>Carteira cripto self-custody.<br>Versão 1.0.1 (build 21).</p>
-<div class="lojas"><div class="botoes"><span class="selo-loja em-breve"><img src="../selos/baixar-na-app-store.svg" alt="Baixar na App Store" width="156" height="52"></span><a class="selo-loja" href="https://play.google.com/store/apps/details?id=app.escalibur.wallet"><img src="../selos/disponivel-no-google-play.png" alt="Disponível no Google Play" width="175" height="52"></a></div><p class="lojas-nota">Em breve na App Store.</p></div>
+<p>Carteira cripto self-custody.<br>Versão 1.0.1 (build 22).</p>
+<div class="lojas"><div class="botoes"><a class="selo-loja" href="https://testflight.apple.com/join/NhEXg5n8"><img src="../selos/baixar-na-app-store.svg" alt="Baixar na App Store" width="156" height="52"></a><a class="selo-loja" href="https://play.google.com/store/apps/details?id=app.escalibur.wallet"><img src="../selos/disponivel-no-google-play.png" alt="Disponível no Google Play" width="175" height="52"></a></div><p class="lojas-nota">No iPhone, pelo TestFlight da Apple.</p></div>
 </div>
 <div>
 <h2>Produto</h2>
@@ -200,7 +200,7 @@
 <div class="rodape-legal">
 <p>A Escalibur Wallet é oferecida por X TECH A.I FUND HOLDING E PARTICIPACOES LTDA, CNPJ 64.019.520/0001-29.</p>
 <p>Apple, iPhone, Face ID e App Store são marcas da Apple Inc. Android, Google Play e o logo do Google Play são marcas do Google LLC. Os logos de redes e moedas pertencem aos seus donos e aparecem só para identificar cada uma.</p>
-<p>Este site foi gerado do commit <a href="https://github.com/Escalibur-Wallet/escalibur-wallet/commit/9cc78523012b8435ef0c807495e43a4a69bfa32e">9cc7852</a>, de 24 nov. 2026. Sem análise de uso, sem cookie, sem nada carregado de outro site.</p>
+<p>Este site foi gerado do commit <a href="https://github.com/Escalibur-Wallet/escalibur-wallet/commit/c6995c1727e9f112912cea8e5e2f4fca0ef86bb6">c6995c1</a>, de 30 nov. 2026. Sem análise de uso, sem cookie, sem nada carregado de outro site.</p>
 </div>
 </div>
 </footer>

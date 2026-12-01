@@ -22,11 +22,11 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://escaliburwallet.com/compartilhar.jpg?v=5b5615c423">
 <link rel="preload" href="../fontes/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../estilo.css?v=915f864566">
+<link rel="stylesheet" href="../estilo.css?v=1313dbab05">
 <link rel="icon" href="../icone-96.png" sizes="96x96" type="image/png">
 <link rel="icon" href="../icone-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="../icone-180.png">
-<script src="../site.js?v=2ddab1d4f9" defer></script>
+<script src="../site.js?v=6cd5dd2678" defer></script>
 </head>
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -73,7 +73,7 @@
 <li><strong>Histórico e tokens de Base, Arbitrum, Polygon e BNB Chain, e o histórico da Linea quando o explorador público dela não responde:</strong> vêm da Alchemy (<code>base-mainnet.g.alchemy.com</code>, <code>arb-mainnet.g.alchemy.com</code>, <code>polygon-mainnet.g.alchemy.com</code>, <code>bnb-mainnet.g.alchemy.com</code>, <code>linea-mainnet.g.alchemy.com</code>), com uma chave gratuita da Escalibur. A chave identifica o app, não você. A Alchemy vê o IP e o endereço consultado, como os outros serviços de cada rede. Ela também guarda, por até 10 dias, o registro de cada consulta feita com a chave da Escalibur, com o endereço consultado e a resposta (transações e saldos), e quem entra na conta da Escalibur na Alchemy consegue ver esse registro.</li>
 <li><strong>Envio protegido na Ethereum:</strong> <code>rpc.flashbots.net</code>, <code>rpc.mevblocker.io</code></li>
 <li><strong>Solana:</strong> <code>api.mainnet.solana.com</code>, <code>public.rpc.solanavibestation.com</code>, <code>solana-mainnet.gateway.tatum.io</code>, <code>solana-rpc.publicnode.com</code></li>
-<li><strong>XRP Ledger:</strong> <code>s1.ripple.com</code>, <code>s2.ripple.com</code>, <code>xrplcluster.com</code></li>
+<li><strong>XRP Ledger:</strong> <code>rpc.ankr.com</code>, <code>s1.ripple.com</code>, <code>s2.ripple.com</code>, <code>xrplcluster.com</code></li>
 <li><strong>Stellar:</strong> <code>horizon.stellar.lobstr.co</code>, <code>horizon.stellar.org</code></li>
 <li><strong>Tron:</strong> <code>api.trongrid.io</code>, <code>api.tronstack.io</code>, <code>tron-rpc.publicnode.com</code></li>
 <li><strong>TON:</strong> <code>tonapi.io</code>, <code>toncenter.com</code></li>
@@ -82,10 +82,11 @@
 <li><strong>Polkadot:</strong> <code>polkadot-asset-hub-rpc.polkadot.io</code>, <code>rpc-asset-hub-polkadot.luckyfriday.io</code>, <code>asset-hub-polkadot-rpc.n.dwellir.com</code>, <code>statemint.api.onfinality.io</code>, <code>polkadot-asset-hub-public-sidecar.parity-chains.parity.io</code>, <code>subquery-history-polkadot-ah-prod.novasama-tech.org</code></li>
 <li><strong>NEAR:</strong> <code>api.fastnear.com</code>, <code>free.rpc.fastnear.com</code>, <code>near.drpc.org</code>, <code>rpc.shitzuapes.xyz</code>, <code>rpc.intea.rs</code>, <code>tx.main.fastnear.com</code></li>
 <li><strong>Aptos:</strong> <code>aptos-rest.publicnode.com</code>, <code>rpc.sentio.xyz</code>, <code>api.mainnet.aptoslabs.com</code></li>
-<li><strong>Trocas e ordens limite:</strong> <code>aggregator-api.kyberswap.com</code>, <code>api.cow.fi</code>, <code>api.jup.ag</code>, <code>api.velora.xyz</code>, <code>li.quest</code>, <code>open-api.de1.exchange</code>. Nas redes como a Ethereum, enquanto você cota, a cotação vai com um endereço sorteado a cada rodada, nunca o seu; o seu endereço só vai aos serviços que montam a troca quando você toca em Revisar: o escolhido e, se a troca for dividida entre serviços ou a simulação recusar o escolhido, os outros dessa troca. A CoW recebe o seu endereço também para conferir se há uma ordem aberta, no máximo a cada 5 minutos.</li>
+<li><strong>Trocas e ordens limite:</strong> <code>aggregator-api.kyberswap.com</code>, <code>api.1inch.com</code>, <code>api.cow.fi</code>, <code>api.jup.ag</code>, <code>api.velora.xyz</code>, <code>li.quest</code>, <code>open-api.de1.exchange</code>. Nas redes como a Ethereum, enquanto você cota, a cotação vai com um endereço sorteado a cada rodada, nunca o seu; o seu endereço só vai aos serviços que montam a troca quando você toca em Revisar: o escolhido e, se a troca for dividida entre serviços ou a simulação recusar o escolhido, os outros dessa troca. A CoW recebe o seu endereço também para conferir se há uma ordem aberta, no máximo a cada 5 minutos. A 1inch recebe o seu endereço e a ordem só quando você cria uma ordem limite nela e, depois disso, o seu endereço para listar as suas ordens abertas naquela rede, no máximo a cada 5 minutos. As trocas feitas pela KyberSwap e pela LI.FI levam o nome "escalibur" gravado na transação, na rede. As ordens da CoW levam o nome "Escalibur" no documento que a CoW publica junto da ordem, e a marca desse documento vai para a rede quando a ordem executa. É público: quem olha vê que aquele endereço usou a Escalibur.</li>
 <li><strong>Ponte entre redes:</strong> <code>iris-api.circle.com</code> (Circle) e <code>app.across.to</code> (Across). A cotação vai sem o seu endereço: só redes, moeda e valor. Para acompanhar uma ponte, o app manda o hash da transação de depósito, que é público na rede.</li>
 <li><strong>Conferir as atualizações do app:</strong> <code>itunes.apple.com</code> (a App Store diz qual é a versão mais nova do app; vai só o identificador do app e o país da loja) e <code>escalibur-wallet.github.io</code> (o site da Escalibur, de onde vem a lista de versões assinada pela Escalibur). Nenhum dos dois recebe endereço, saldo ou carteira.</li>
 </ul>
+<p>Todo pedido do app a esses serviços leva o nome "EscaliburWallet" como identificação do programa, sem a versão do app nem a do sistema: cada serviço sabe que o pedido veio da Escalibur.</p>
 <p>Cada um desses serviços tem a própria política de privacidade.</p>
 <h2>Permissões do iPhone</h2>
 <ul>
@@ -109,8 +110,8 @@
 <div class="rodape-colunas">
 <div class="rodape-marca">
 <a class="marca" href="../"><img src="../icone-64.png" alt="" width="28" height="28">Escalibur Wallet</a>
-<p>Carteira cripto self-custody.<br>Versão 1.0.1 (build 21).</p>
-<div class="lojas"><div class="botoes"><span class="selo-loja em-breve"><img src="../selos/baixar-na-app-store.svg" alt="Baixar na App Store" width="156" height="52"></span><a class="selo-loja" href="https://play.google.com/store/apps/details?id=app.escalibur.wallet"><img src="../selos/disponivel-no-google-play.png" alt="Disponível no Google Play" width="175" height="52"></a></div><p class="lojas-nota">Em breve na App Store.</p></div>
+<p>Carteira cripto self-custody.<br>Versão 1.0.1 (build 22).</p>
+<div class="lojas"><div class="botoes"><a class="selo-loja" href="https://testflight.apple.com/join/NhEXg5n8"><img src="../selos/baixar-na-app-store.svg" alt="Baixar na App Store" width="156" height="52"></a><a class="selo-loja" href="https://play.google.com/store/apps/details?id=app.escalibur.wallet"><img src="../selos/disponivel-no-google-play.png" alt="Disponível no Google Play" width="175" height="52"></a></div><p class="lojas-nota">No iPhone, pelo TestFlight da Apple.</p></div>
 </div>
 <div>
 <h2>Produto</h2>
@@ -128,7 +129,7 @@
 <div class="rodape-legal">
 <p>A Escalibur Wallet é oferecida por X TECH A.I FUND HOLDING E PARTICIPACOES LTDA, CNPJ 64.019.520/0001-29.</p>
 <p>Apple, iPhone, Face ID e App Store são marcas da Apple Inc. Android, Google Play e o logo do Google Play são marcas do Google LLC. Os logos de redes e moedas pertencem aos seus donos e aparecem só para identificar cada uma.</p>
-<p>Este site foi gerado do commit <a href="https://github.com/Escalibur-Wallet/escalibur-wallet/commit/9cc78523012b8435ef0c807495e43a4a69bfa32e">9cc7852</a>, de 24 nov. 2026. Sem análise de uso, sem cookie, sem nada carregado de outro site.</p>
+<p>Este site foi gerado do commit <a href="https://github.com/Escalibur-Wallet/escalibur-wallet/commit/c6995c1727e9f112912cea8e5e2f4fca0ef86bb6">c6995c1</a>, de 30 nov. 2026. Sem análise de uso, sem cookie, sem nada carregado de outro site.</p>
 </div>
 </div>
 </footer>
